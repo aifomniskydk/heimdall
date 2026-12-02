@@ -36567,9 +36567,18 @@
       "http_ok": true,
       "http_response_time_ms": 1206.182,
       "resolved_ip": "91.226.144.135"
+    },
+    {
+      "timestamp": "2026-12-02 02:40:39",
+      "whois_ok": true,
+      "ssl_ok": false,
+      "http_status": 200,
+      "http_ok": true,
+      "http_response_time_ms": 1122.3799999999999,
+      "resolved_ip": "91.226.144.135"
     }
   ],
-  "ip_address": "52.233.87.119",
+  "ip_address": "145.132.91.168",
   "whois_expiry": "2027-02-26",
   "nameservers": null,
   "registrar": null,
