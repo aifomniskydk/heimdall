@@ -36585,11 +36585,25 @@
       "http_ok": true,
       "http_response_time_ms": 1305.8829999999998,
       "resolved_ip": "91.226.144.135"
+    },
+    {
+      "timestamp": "2026-12-04 01:57:40",
+      "whois_ok": true,
+      "ssl_ok": true,
+      "http_status": 200,
+      "http_ok": true,
+      "http_response_time_ms": 1027.152,
+      "resolved_ip": "91.226.144.135"
     }
   ],
-  "ip_address": "52.250.69.185",
+  "ip_address": "64.236.142.133",
   "whois_expiry": "2027-02-26",
-  "nameservers": null,
+  "nameservers": [
+    "ns1.openhost.dk",
+    "ns2.openhost.dk",
+    "ns3.openhost.dk",
+    "ns4.openhost.dk"
+  ],
   "registrar": null,
-  "ssl_expiry": "2026-05-28"
+  "ssl_expiry": "2027-02-06"
 }
