@@ -36972,9 +36972,18 @@
       "http_ok": true,
       "http_response_time_ms": 1079.8609999999999,
       "resolved_ip": "91.226.144.135"
+    },
+    {
+      "timestamp": "2026-12-20 00:07:28",
+      "whois_ok": true,
+      "ssl_ok": true,
+      "http_status": 200,
+      "http_ok": true,
+      "http_response_time_ms": 1098.917,
+      "resolved_ip": "91.226.144.135"
     }
   ],
-  "ip_address": "20.64.107.200",
+  "ip_address": "20.59.253.248",
   "whois_expiry": "2027-02-26",
   "nameservers": [
     "ns1.openhost.dk",
