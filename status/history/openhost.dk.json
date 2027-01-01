@@ -37440,9 +37440,18 @@
       "http_ok": true,
       "http_response_time_ms": 1067.561,
       "resolved_ip": "91.226.144.135"
+    },
+    {
+      "timestamp": "2027-01-01 18:59:21",
+      "whois_ok": true,
+      "ssl_ok": true,
+      "http_status": 200,
+      "http_ok": true,
+      "http_response_time_ms": 1229.973,
+      "resolved_ip": "91.226.144.135"
     }
   ],
-  "ip_address": "20.127.245.162",
+  "ip_address": "4.249.20.99",
   "whois_expiry": "2027-02-26",
   "nameservers": [
     "ns1.openhost.dk",
