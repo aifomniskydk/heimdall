@@ -3,15 +3,15 @@
     {
       "domain": "openhost.dk",
       "history_entry": {
-        "timestamp": "2027-01-02 07:02:14",
+        "timestamp": "2027-01-02 14:23:56",
         "whois_ok": true,
         "ssl_ok": true,
         "http_status": 200,
         "http_ok": true,
-        "http_response_time_ms": 1210.828,
+        "http_response_time_ms": 1203.741,
         "resolved_ip": "91.226.144.135"
       },
-      "ip_address": "3.42.157.166",
+      "ip_address": "3.42.157.53",
       "whois_expiry": "2027-02-26",
       "nameservers": [
         "ns1.openhost.dk",
@@ -23,6 +23,6 @@
       "ssl_expiry": "2027-02-06"
     }
   ],
-  "last_updated": "02-01-2027 08:02:14",
-  "ip_address": "3.42.157.166"
+  "last_updated": "02-01-2027 15:23:56",
+  "ip_address": "3.42.157.53"
 }
